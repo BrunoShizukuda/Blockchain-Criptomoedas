@@ -48,3 +48,29 @@ A resposta abordou três aspectos principais:
 **Evidência:**
 ![Resposta do NotebookLM](evidencias/pergunta-01.png)
 
+### Pergunta 2 — O que são Criptomoedas?
+
+**Pergunta realizada:**
+O que são criptomoedas, como funcionam suas transações e qual é a relação entre criptografia, blockchain e carteiras digitais?
+
+**Resposta obtida:**
+O NotebookLM explicou que criptomoedas são ativos digitais que utilizam criptografia para garantir a segurança das transações e operam em redes descentralizadas.
+
+A resposta abordou três aspectos principais:
+
+- **Funcionamento das transações:** transferências P2P, agrupamento em blocos, validação por consenso e registro imutável.
+- **Carteiras digitais:** diferenças entre carteiras quentes e frias e sua função no armazenamento das chaves privadas.
+- **Integração entre tecnologias:** utilização de chaves públicas e privadas para autorizar transações e blockchain para registrar as movimentações.
+
+**Fontes utilizadas:**
+
+- Kaspersky — O que é criptomoeda?
+- IBM — O que é Blockchain?
+
+**Evidência:**
+
+![Resposta do NotebookLM](evidencias/pergunta-02.png)
+
+## 5. Link do NotebookLM
+
+https://notebook.google.com/notebook/d7d22d60-7486-404c-abf3-24c89d698eb1
